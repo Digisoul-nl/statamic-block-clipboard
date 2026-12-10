@@ -1,0 +1,27 @@
+{
+    "name": "digisoul/statamic-block-clipboard",
+    "description": "Copy a Replicator block and paste it on another page in the Statamic Control Panel",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["statamic", "addon", "replicator", "clipboard", "copy", "paste"],
+    "require": {
+        "php": "^8.2",
+        "statamic/cms": "^6.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Digisoul\\BlockClipboard\\": "src"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Digisoul\\BlockClipboard\\ServiceProvider"
+            ]
+        },
+        "statamic": {
+            "name": "Digisoul Block Clipboard",
+            "description": "Copy a Replicator block and paste it on another page"
+        }
+    }
+}

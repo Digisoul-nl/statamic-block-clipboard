@@ -1,0 +1,12 @@
+{
+    "Copy Block": "Blok kopiëren",
+    "Paste Block": "Blok plakken",
+    "Paste Block Below": "Blok hieronder plakken",
+    "Block copied. Open the page you want it on and choose \"Paste Block\".": "Blok gekopieerd. Open de pagina waar het moet komen en kies \"Blok plakken\".",
+    "Block pasted. Save the page to keep it.": "Blok geplakt. Sla de pagina op om het te bewaren.",
+    "This block could not be copied.": "Dit blok kon niet worden gekopieerd.",
+    "The block could not be pasted here.": "Het blok kon hier niet worden geplakt.",
+    "There is no copied block anymore. Copy the block again.": "Er staat geen gekopieerd blok meer klaar. Kopieer het blok opnieuw.",
+    "The copied block (:block) cannot be used in this field.": "Het gekopieerde blok (:block) past niet in dit veld.",
+    "This field has reached its maximum number of blocks.": "Dit veld heeft het maximale aantal blokken bereikt."
+}
